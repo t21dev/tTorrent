@@ -153,6 +153,18 @@ powershell -ExecutionPolicy Bypass -File ttorrent\scripts\build.ps1   # build\Re
 
 Needs Visual Studio Build Tools 2022, CMake and Python (for `aqtinstall`). How we work and check changes: [ttorrent/AGENTS.md](ttorrent/AGENTS.md), [DESIGN.md](ttorrent/DESIGN.md), [VERIFY.md](ttorrent/VERIFY.md).
 
+## Why aren't the downloads signed?
+
+Code signing costs money every year: Apple charges $99 a year, and Windows certificates usually cost more. tTorrent is free, so the downloads on GitHub aren't signed yet. If you'd rather be careful:
+
+Check any download against the SHA-256 checksums published with each release, or build it from source.
+
+Signed downloads on every platform are the plan. [Supporting the project](#support) helps pay for the certificates.
+
+## Support
+
+This project is free and open source. If it saves you time, you can support [Team 21](https://t21.dev) on [Patreon](https://www.patreon.com/triptex). It pays for code signing, app store fees and servers. In Bangladesh? You can support in taka on [SupportKori](https://www.supportkori.com/triptex).
+
 ## Licence and credits
 
 tTorrent began as a fork of [qBittorrent](https://www.qbittorrent.org/) and is being rebuilt from there to be leaner, faster and cleaner. Thanks to the qBittorrent project and its contributors, whose work it started from, and to [libtorrent](https://www.libtorrent.org/).
