@@ -12,6 +12,11 @@ It stays light with hundreds of torrents, and it handles what usually needs scri
 
 ## Install
 
+> [!IMPORTANT]
+> **tTorrent is not malware.** Windows Defender, SmartScreen or another antivirus may warn about or block the download. For files from our [Releases page](https://github.com/t21dev/tTorrent/releases), that is a false positive: they aren't code-signed yet, and security tools often distrust new, unsigned apps.
+>
+> tTorrent is open source, so anyone can read the code or build it. To be sure you have the real file, compare its SHA-256 with `sha256-<version>.txt` in the same release. [Why aren't the downloads signed?](#why-arent-the-downloads-signed)
+
 Download the latest version from [Releases](https://github.com/t21dev/tTorrent/releases/latest). It needs 64-bit Windows 10 or 11.
 
 - **Installer** (`tTorrent-<version>-windows-x64-setup.exe`): installs in `C:\Program Files\tTorrent`, so Windows asks for admin rights once. You choose:
