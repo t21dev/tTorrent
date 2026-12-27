@@ -78,7 +78,7 @@ Screenshots use open movies from the Blender Foundation as sample torrents.
 
 ## Compared with qBittorrent
 
-tTorrent began as a fork of qBittorrent 5.3 and takes in each qBittorrent release; it is now built on 5.3.1. Here is how the two compare today.
+tTorrent began as a fork of qBittorrent 5.3 and takes in each qBittorrent release; it is now built on 5.3.2. Here is how the two compare today.
 
 ### Performance
 
@@ -137,7 +137,7 @@ These features are switched off in one place (`src/gui/dose/dosetrim.cpp`), not 
 
 ## Private trackers
 
-Trackers see tTorrent as qBittorrent: the peer ID and user agent are qBittorrent's (5.3.1 today), so a tracker that allows qBittorrent accepts tTorrent too. Only people see tTorrent's own version.
+Trackers see tTorrent as qBittorrent: the peer ID and user agent are qBittorrent's (5.3.2 today), so a tracker that allows qBittorrent accepts tTorrent too. Only people see tTorrent's own version.
 
 ## Troubleshooting
 
